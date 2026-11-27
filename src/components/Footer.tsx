@@ -88,7 +88,23 @@ export default function Footer() {
                   <Typography variant="body2" sx={{ fontWeight: 400, fontSize: 20 }}>
                     05324401740
                   </Typography>
-                  
+                                   <Typography variant="body2" sx={{ fontWeight: 800, fontSize: 20 }}>
+                    {t('email')}
+                  </Typography>
+
+                  <Link 
+  href="mailto:info@orangedentclinic.com" 
+  variant="body2" 
+  underline="hover" // İsteğe bağlı: 'none', 'hover' veya 'always'
+  sx={{ 
+    fontWeight: 400, 
+    fontSize: 20,
+    color: 'inherit' // Mevcut metin rengini korumak istersen
+  }}
+>
+  info@orangedentclinic.com
+</Link>
+                    
  
                 </Stack>
  <Box
