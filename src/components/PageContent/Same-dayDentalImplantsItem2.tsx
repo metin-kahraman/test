@@ -20,25 +20,25 @@ import {
         </Typography>
 
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value`)}
+                  {t(`item2.value`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value2`)}
+                  {t(`item2.value2`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value3`)}
+                  {t(`item2.value3`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value4`)}
+                  {t(`item2.value4`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value5`)}
+                  {t(`item2.value5`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value6`)}
+                  {t(`item2.value6`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value7`)}
+                  {t(`item2.value7`)}
         </Typography>
 
       </Box>

@@ -20,28 +20,28 @@ import {
         </Typography>
 
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value`)}
+                  {t(`item6.value`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value2`)}
+                  {t(`item6.value2`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value3`)}
+                  {t(`item6.value3`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value4`)}
+                  {t(`item6.value4`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value5`)}
+                  {t(`item6.value5`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value6`)}
+                  {t(`item6.value6`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value7`)}
+                  {t(`item6.value7`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value8`)}
+                  {t(`item6.value8`)}
         </Typography>
       </Box>
     );

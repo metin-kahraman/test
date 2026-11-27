@@ -26,13 +26,13 @@ const Halitosis = () => {
         {t(`item1.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item1.value`)}
+                {t(`item1.value`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item1.value2`)}
+                {t(`item1.value2`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item1.value3`)}
+                {t(`item1.value3`)}
       </Typography>
 
       <img
@@ -57,7 +57,7 @@ const Halitosis = () => {
         {t(`item2.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value`)}
+                {t(`item2.value`)}
       </Typography>
       <Typography
         align="center"
@@ -69,25 +69,25 @@ const Halitosis = () => {
         {t(`item3.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value`)}
+                {t(`item3.value`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value2`)}
+                {t(`item3.value2`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value3`)}
+                {t(`item3.value3`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value4`)}
+                {t(`item3.value4`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value5`)}
+                {t(`item3.value5`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value6`)}
+                {t(`item3.value6`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value7`)}
+                {t(`item3.value7`)}
       </Typography>
     </Box>
   );

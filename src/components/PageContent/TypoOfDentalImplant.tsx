@@ -20,17 +20,17 @@ import {
         {t(`item5.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item5.value.title`)}
+                  {t(`item5.value.title`)}
         </Typography>
         <Typography display="inline" sx={{ fontWeight: 'bold', m: 1 }} color="#388E3C" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item5.value.item1.title`)}
+                {t(`item5.value.item1.title`)}
         </Typography>
         <Typography display="inline" gutterBottom>
           {t(`item5.value.item1.value`)}
         </Typography>
         <Typography></Typography>
         <Typography display="inline" sx={{ fontWeight: 'bold', m: 1 }} color="#388E3C" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item5.value.item2.title`)}
+                {t(`item5.value.item2.title`)}
         </Typography>
         <Typography display="inline" gutterBottom>
           {t(`item5.value.item2.value`)}
@@ -39,26 +39,26 @@ import {
         {t(`item6.title`)}
         </Typography>
         <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item6.value`)}
+                {t(`item6.value`)}
         </Typography>
         <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`item7.title`)}
         </Typography>
         <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item7.value.title`)}
+                {t(`item7.value.title`)}
         </Typography>
         <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item7.value.subTitle`)}
+                {t(`item7.value.subTitle`)}
         </Typography>
         <Typography display="inline" sx={{ fontWeight: 'bold', m: 1 }} color="#388E3C" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item7.value.item1.title`)}
+                {t(`item7.value.item1.title`)}
         </Typography>
         <Typography display="inline" gutterBottom>
           {t(`item7.value.item1.value`)}
         </Typography>
         <Typography></Typography>
         <Typography display="inline" sx={{ fontWeight: 'bold', m: 1 }} color="#388E3C" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item7.value.item2.title`)}
+                {t(`item7.value.item2.title`)}
         </Typography>
         <Typography display="inline" gutterBottom>
           {t(`item7.value.item2.value`)}
@@ -67,19 +67,19 @@ import {
         {t(`item8.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item8.value`)}
+                  {t(`item8.value`)}
         </Typography>
         <Typography  color="#388E3C" variant="h6" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item9.title`)}
+                {t(`item9.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item9.value`)}
+                  {t(`item9.value`)}
         </Typography>
         <Typography  color="#388E3C" variant="h6" gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item10.title`)}
+                {t(`item10.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item10.value`)}
+                  {t(`item10.value`)}
         </Typography>
       </Box>
     );

@@ -20,37 +20,37 @@ import {
         {t(`typeOfDenture.item4.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item4.value`)}
+                  {t(`typeOfDenture.item4.value`)}
         </Typography>
         <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`typeOfDenture.item4.item1.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item4.item1.value`)}
+                  {t(`typeOfDenture.item4.item1.value`)}
         </Typography>
         <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`typeOfDenture.item4.item2.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item4.item2.value`)}
+                  {t(`typeOfDenture.item4.item2.value`)}
         </Typography>
         <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`typeOfDenture.item4.item3.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item4.item3.value`)}
+                  {t(`typeOfDenture.item4.item3.value`)}
         </Typography>
         <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`typeOfDenture.item4.item4.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item4.item4.value`)}
+                  {t(`typeOfDenture.item4.item4.value`)}
         </Typography>
         <Typography   color="#388E3C" variant="h6" gutterBottom>
         {t(`typeOfDenture.item1.item1.title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`typeOfDenture.item1.item1.value`)}
+                  {t(`typeOfDenture.item1.item1.value`)}
         </Typography>
 
 

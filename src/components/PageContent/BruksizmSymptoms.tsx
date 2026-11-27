@@ -21,7 +21,7 @@ const BruksizmSymptoms = () => {
                     {t(`item4.title`)}
                 </Typography>
                 <Typography gutterBottom>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item4.value`)}
+                            {t(`item4.value`)}
                 </Typography>
             </Grid>
 
@@ -29,16 +29,16 @@ const BruksizmSymptoms = () => {
                 <Box p={2}>
 
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item1`)}
+                        &#x2022; {t(`item4.item1`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item2`)}                    </Typography>
+                        &#x2022; {t(`item4.item2`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item3`)}                    </Typography>
+                        &#x2022; {t(`item4.item3`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item4`)}                    </Typography>
+                        &#x2022; {t(`item4.item4`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item5`)}                    </Typography>
+                        &#x2022; {t(`item4.item5`)}                    </Typography>
                 </Box>
 
             </Grid>
@@ -47,16 +47,16 @@ const BruksizmSymptoms = () => {
                 <Box p={2}>
 
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item6`)}
+                        &#x2022; {t(`item4.item6`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item7`)}                    </Typography>
+                        &#x2022; {t(`item4.item7`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item8`)}                    </Typography>
+                        &#x2022; {t(`item4.item8`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item9`)}                    </Typography>
+                        &#x2022; {t(`item4.item9`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item10`)}                    </Typography>
+                        &#x2022; {t(`item4.item10`)}                    </Typography>
                 </Box>
 
             </Grid>
@@ -65,14 +65,14 @@ const BruksizmSymptoms = () => {
                 <Box p={2}>
 
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item11`)}
+                        &#x2022; {t(`item4.item11`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item12`)}                    </Typography>
+                        &#x2022; {t(`item4.item12`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item13`)}                    </Typography>
+                        &#x2022; {t(`item4.item13`)}                    </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`item4.item14`)}                    </Typography>
+                        &#x2022; {t(`item4.item14`)}                    </Typography>
 
                 </Box>
 
@@ -82,7 +82,7 @@ const BruksizmSymptoms = () => {
                     {t(`item5.title`)}
                 </Typography>
                 <Typography align="justify" gutterBottom>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item5.value`)}
+                            {t(`item5.value`)}
                 </Typography>
             </Grid>
         </Grid>

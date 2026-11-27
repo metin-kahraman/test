@@ -21,7 +21,7 @@ const TemporaryDentalOptionsOne = () => {
                     {t(`MainContent.item1.title`)}
                 </Typography>
                 <Typography gutterBottom>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item1.value`)}
+                            {t(`MainContent.item1.value`)}
                 </Typography>
 
             </Box>
@@ -31,17 +31,17 @@ const TemporaryDentalOptionsOne = () => {
                         {t(`MainContent.item1.positiveOps.title`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.positiveOps.item1`)}
+                        &#x2022; {t(`MainContent.item1.positiveOps.item1`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.positiveOps.item2`)}
+                        &#x2022; {t(`MainContent.item1.positiveOps.item2`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.positiveOps.item3`)}
+                        &#x2022; {t(`MainContent.item1.positiveOps.item3`)}
                     </Typography>      <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.positiveOps.item4`)}
+                        &#x2022; {t(`MainContent.item1.positiveOps.item4`)}
                     </Typography>      <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.positiveOps.item5`)}
+                        &#x2022; {t(`MainContent.item1.positiveOps.item5`)}
                     </Typography>
                 </Box>
 
@@ -52,13 +52,13 @@ const TemporaryDentalOptionsOne = () => {
                         {t(`MainContent.item1.negativeOps.title`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.negativeOps.item1`)}
+                        &#x2022; {t(`MainContent.item1.negativeOps.item1`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.negativeOps.item2`)}
+                        &#x2022; {t(`MainContent.item1.negativeOps.item2`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item1.negativeOps.item3`)}
+                        &#x2022; {t(`MainContent.item1.negativeOps.item3`)}
                     </Typography>
                 </Box>
             </Grid>

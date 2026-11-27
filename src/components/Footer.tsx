@@ -18,7 +18,7 @@ import SitemarkIcon from './SitemarkIcon';
 import CustomDivider from './CustomDivider';
 import { useTranslations } from 'next-intl';
 import { useLocale } from 'next-intl';
-
+import htIcon from '../../public/images/health-turkiye.png';
 
 function Copyright() {
   return (
@@ -27,7 +27,6 @@ function Copyright() {
       <Link color="text.secondary" href="https://mui.com/">
         Sitemark
       </Link>
-      &nbsp;
       {new Date().getFullYear()}
     </Typography>
   );
@@ -90,8 +89,19 @@ export default function Footer() {
                     05324401740
                   </Typography>
                   
+ 
                 </Stack>
-
+ <Box
+  component="img"
+  src={htIcon.src}
+  alt="Logo"
+  sx={{
+    width: 120,
+    height: 'auto',
+    display: 'block',
+    mx: 'auto', // marginLeft: 'auto' ve marginRight: 'auto' kısaltmasıdır
+  }}
+/>
               </Box>
             </Grid>
             <Grid item xs={12} md={6}>

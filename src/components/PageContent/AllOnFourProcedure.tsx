@@ -19,22 +19,22 @@ const AllOnFourProcedure = () => {
       {t(`MainContent.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item1`)}
+                {t(`MainContent.item1`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item2`)}
+                {t(`MainContent.item2`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item3`)}
+                {t(`MainContent.item3`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item4`)}
+                {t(`MainContent.item4`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item5`)}
+                {t(`MainContent.item5`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item6`)}
+                {t(`MainContent.item6`)}
       </Typography>
     </Box>
   );

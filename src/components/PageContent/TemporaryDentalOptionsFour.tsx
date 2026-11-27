@@ -21,7 +21,7 @@ const TemporaryDentalOptionsFour = () => {
                     {t(`MainContent.item4.title`)}
                 </Typography>
                 <Typography gutterBottom>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item4.value`)}
+                            {t(`MainContent.item4.value`)}
                 </Typography>
 
             </Box>
@@ -31,15 +31,15 @@ const TemporaryDentalOptionsFour = () => {
                         {t(`MainContent.item4.positiveOps.title`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.positiveOps.item1`)}
+                        &#x2022; {t(`MainContent.item4.positiveOps.item1`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.positiveOps.item2`)}
+                        &#x2022; {t(`MainContent.item4.positiveOps.item2`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.positiveOps.item3`)}
+                        &#x2022; {t(`MainContent.item4.positiveOps.item3`)}
                     </Typography>      <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.positiveOps.item4`)}
+                        &#x2022; {t(`MainContent.item4.positiveOps.item4`)}
                     </Typography> 
                 </Box>
 
@@ -50,16 +50,16 @@ const TemporaryDentalOptionsFour = () => {
                         {t(`MainContent.item4.negativeOps.title`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.negativeOps.item1`)}
+                        &#x2022; {t(`MainContent.item4.negativeOps.item1`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.negativeOps.item2`)}
+                        &#x2022; {t(`MainContent.item4.negativeOps.item2`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.negativeOps.item3`)}
+                        &#x2022; {t(`MainContent.item4.negativeOps.item3`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &#x2022;&nbsp;{t(`MainContent.item4.negativeOps.item4`)}
+                        &#x2022; {t(`MainContent.item4.negativeOps.item4`)}
                     </Typography>
                 </Box>
             </Grid>
@@ -81,16 +81,16 @@ const TemporaryDentalOptionsFour = () => {
                         {t(`Finally.title`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                        &nbsp;{t(`Finally.value`)}
+                         {t(`Finally.value`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                    &nbsp;{t(`Finally.value2`)}
+                     {t(`Finally.value2`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                    &nbsp;{t(`Finally.value3`)}
+                     {t(`Finally.value3`)}
                     </Typography>
                     <Typography sx={{ pl: 3 }} gutterBottom >
-                    &nbsp;{t(`Finally.value4`)}
+                     {t(`Finally.value4`)}
                     </Typography>
                 </Box>
             </Grid>

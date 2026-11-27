@@ -19,7 +19,7 @@ import {
         {t(`title`)}
         </Typography>
         <Typography gutterBottom>
-          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`value`)}
+                  {t(`value`)}
         </Typography>
 
       </Box>

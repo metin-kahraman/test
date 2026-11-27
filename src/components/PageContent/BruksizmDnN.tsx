@@ -19,19 +19,19 @@ const BruksizmDnN = () => {
         {t(`item1.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item1.value`)}
+                {t(`item1.value`)}
       </Typography>
       <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`item2.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item2.value`)}
+                {t(`item2.value`)}
       </Typography>{" "}
       <Typography align="center" color="#388E3C" variant="h5" gutterBottom>
         {t(`item3.title`)}
       </Typography>
       <Typography gutterBottom>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`item3.value`)}
+                {t(`item3.value`)}
       </Typography>
     </Box>
   );

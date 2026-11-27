@@ -21,7 +21,7 @@ const TemporaryDentalOptionsThree = () => {
                     {t(`MainContent.item3.title`)}
                 </Typography>
                 <Typography gutterBottom>
-                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{t(`MainContent.item3.value`)}
+                            {t(`MainContent.item3.value`)}
                 </Typography>
 
             </Box>

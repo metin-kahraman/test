@@ -39,9 +39,9 @@ const StyledToolbar = styled(Toolbar)(({ theme }) => ({
 const languages = [
   { code: "en", flagUrl: "https://flagcdn.com/w320/gb.png" },
   { code: "tr", flagUrl: "https://flagcdn.com/w320/tr.png" },
-  { code: "ru", flagUrl: "https://flagcdn.com/w320/ru.png" },
-  { code: "pl", flagUrl: "https://flagcdn.com/w320/pl.png" },
-  { code: "lt", flagUrl: "https://flagcdn.com/w320/lt.png" },
+  //{ code: "ru", flagUrl: "https://flagcdn.com/w320/ru.png" },
+  //{ code: "pl", flagUrl: "https://flagcdn.com/w320/pl.png" },
+  //{ code: "lt", flagUrl: "https://flagcdn.com/w320/lt.png" },
 ];
 
 const CustomSelect = styled(Select)(({ theme }) => ({
