@@ -122,6 +122,37 @@
       "url": "meniu"
     }
   },
+  "DentistPage": {
+    "close": "Uždaryti",
+    "specialties": {
+      "generalDentist": "Bendrosios praktikos odontologas",
+      "pedodontist": "Vaikų odontologas"
+    },
+    "universities": {
+      "hacettepe": "Hadžetepės universitetas",
+      "istanbulOkan": "Stambulo Okano universitetas",
+      "istanbulKent": "Stambulo Kento universitetas",
+      "suleymanDemirel": "Suleimano Demirelio universitetas"
+    },
+    "doctors": {
+      "mehmetSitkiTuncay": {
+        "name": "Dt. Mehmet Sıtkı Tuncay",
+        "bio": "Mehmet Sıtkı Tuncay 2002 m. baigė Hadžetepės universiteto Odontologijos fakultetą. Baigęs studijas jis nepertraukiamai tęsia profesinę veiklą ir atidžiai seka skaitmeninės odontologijos taikymo naujoves. Vadovaudamasis savo profesine patirtimi, jis tęsia darbą visų pirma chirurginės odontologijos ir implantacijos srityse; pacientams siūlo saugius, kruopščius ir individualiai pritaikytus gydymo metodus."
+      },
+      "sibelZeynepArslan": {
+        "name": "Dt. Sibel Zeynep Arslan",
+        "bio": "Dt. Sibel Zeynep Arslan 2023 m. baigė Stambulo Okano universiteto Odontologijos fakultetą. Ji tęsia profesinę veiklą bendrosios odontologijos srityje ir užsiima burnos bei dantų sveikatos priežiūra, visų pirma estetine odontologija, restauraciniu gydymu, proteziniu dantų gydymu, periodontologiniu gydymu, dantų balinimu ir šypsenos dizainu. Savo pacientams ji siūlo gydymą, derinantį estetiką ir funkciją, laikydamasi šiuolaikinių gydymo metodų."
+      },
+      "huriyeSudeAvci": {
+        "name": "Dt. Huriye Sude Avcı",
+        "bio": "Dt. Huriye Sude Avcı 2024 m. baigė Stambulo Kento universiteto Odontologijos fakultetą. Praktikuodama bendrąją odontologiją, ji teikia paslaugas restauracinės ir estetinės odontologijos, endodontijos, burnos higienos, profilaktinės odontologijos srityse, taip pat atlieka diagnostiką ir gydymą."
+      },
+      "burcuErdemDemir": {
+        "name": "Spec. dt. Burcu Erdem Demir",
+        "bio": "Spec. dt. Burcu Erdem Demir 2021 m. baigė Suleimano Demirelio universiteto Odontologijos fakultetą. Specializacijos mokymus ji baigė to paties universiteto Pedodontijos katedroje ir 2025 m. įgijo vaikų odontologijos specialistės vardą. Jos klinikinės darbo sritys apima profilaktinę ir prevencinę odontologiją, fluoro ir fissūrų sandariklių taikymą, pieninių ir nuolatinių dantų restauracinį bei endodontinį gydymą, gyvybingos pulpos gydymą, estetines ir nerūdijančio plieno karūnas, dantų traumų valdymą, vystymosi dantų anomalijas, vietos palaikiklių taikymą ir dantų gydymą taikant bendrąją anesteziją. Vadovaudamasi šiuolaikiniais moksliniais metodais, ji siūlo saugų ir į vaiką orientuotą gydymą, atitinkantį individualius vaikų poreikius."
+      }
+    }
+  },
   "aboutUs": {
     "title": "Apie mus",
     "slogan1": "Jūsų Šypsena Yra",

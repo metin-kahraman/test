@@ -95,7 +95,7 @@ export default async function Home({ params }: PageProps) {
     <main>
       <Hero />
       <Services />
-      <ReviewSlider />
+      {/*<ReviewSlider />*/}
       <Partners partners={partnersData} />
       <WhyChooseUs />
     </main>

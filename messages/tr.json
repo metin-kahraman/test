@@ -57,6 +57,37 @@
     "allApplications":"Tüm Uygulamalar",
     "showMore":"Daha Fazla Göster"
   },
+  "DentistPage": {
+    "close": "Kapat",
+    "specialties": {
+      "generalDentist": "Genel Diş Hekimi",
+      "pedodontist": "Çocuk Diş Hekimi"
+    },
+    "universities": {
+      "hacettepe": "Hacettepe Üniversitesi",
+      "istanbulOkan": "İstanbul Okan Üniversitesi",
+      "istanbulKent": "İstanbul Kent Üniversitesi",
+      "suleymanDemirel": "Süleyman Demirel Üniversitesi"
+    },
+    "doctors": {
+      "mehmetSitkiTuncay": {
+        "name": "Dt. Mehmet Sıtkı Tuncay",
+        "bio": "Mehmet Sıtkı Tuncay, 2002 yılında Hacettepe Üniversitesi Diş Hekimliği Fakültesi'nden mezun olmuştur. Mezuniyetinin ardından mesleki çalışmalarını aralıksız sürdürerek, dijital diş hekimliği uygulamalarını yakından takip etmektedir. Mesleki deneyimi doğrultusunda özellikle cerrahi diş hekimliği ve implant uygulamaları alanlarında çalışmalarını sürdürmekte; hastalarına güvenli, özenli ve kişiye özel tedavi yaklaşımları sunmaktadır."
+      },
+      "sibelZeynepArslan": {
+        "name": "Dt. Sibel Zeynep Arslan",
+        "bio": "Dt. Sibel Zeynep Arslan, 2023 yılında İstanbul Okan Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldu. Mesleki çalışmalarını genel diş hekimliği alanında sürdürmekte olup; estetik diş hekimliği, restoratif tedaviler, protetik diş tedavileri, periodontal tedaviler, diş beyazlatma ve gülüş tasarımı başta olmak üzere ağız ve diş sağlığı uygulamalarıyla ilgilenmektedir. Hastalarına güncel tedavi yaklaşımları doğrultusunda, estetik ve fonksiyonu bir arada gözeten tedaviler sunmaktadır."
+      },
+      "huriyeSudeAvci": {
+        "name": "Dt. Huriye Sude Avcı",
+        "bio": "Dt. Huriye Sude Avcı, 2024 yılında İstanbul Kent Üniversitesi Diş Hekimliği Fakültesi'nden mezun olmuştur. Genel diş hekimliği pratiği kapsamında; restoratif ve estetik diş hekimliği, endodonti, ağız hijyeni, koruyucu diş hekimliği ile teşhis ve tedavi uygulamaları alanlarında hizmet vermektedir."
+      },
+      "burcuErdemDemir": {
+        "name": "Uzm. Dt. Burcu Erdem Demir",
+        "bio": "Uzm. Dt. Burcu Erdem Demir, 2021 yılında Süleyman Demirel Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldu. Uzmanlık eğitimini aynı üniversitenin Pedodonti Anabilim Dalı'nda tamamlayarak 2025 yılında Çocuk Diş Hekimliği alanında uzmanlık unvanını aldı. Klinik çalışma alanları arasında koruyucu ve önleyici diş hekimliği uygulamaları, florür ve fissür örtücü uygulamaları, süt ve daimi dişlerin restoratif ve endodontik tedavileri, vital pulpa tedavileri, estetik ve paslanmaz çelik kron uygulamaları, dental travma yönetimi, gelişimsel diş anomalileri, yer tutucu uygulamaları ve genel anestezi altında diş tedavileri yer almaktadır. Güncel bilimsel yaklaşımlar doğrultusunda, çocukların bireysel ihtiyaçlarına uygun, güvenli ve çocuk odaklı tedaviler sunmaktadır."
+      }
+    }
+  },
   "TreatmentsPage": {
     "titles": {
       "T1": "Estetik Diş Hekimliği",

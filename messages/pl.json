@@ -122,6 +122,37 @@
       "url": "menu"
     }
   },
+  "DentistPage": {
+    "close": "Zamknij",
+    "specialties": {
+      "generalDentist": "Stomatolog ogólny",
+      "pedodontist": "Stomatolog dziecięcy"
+    },
+    "universities": {
+      "hacettepe": "Uniwersytet Hacettepe",
+      "istanbulOkan": "Uniwersytet Okan w Stambule",
+      "istanbulKent": "Uniwersytet Kent w Stambule",
+      "suleymanDemirel": "Uniwersytet Suleymana Demirela"
+    },
+    "doctors": {
+      "mehmetSitkiTuncay": {
+        "name": "Dt. Mehmet Sıtkı Tuncay",
+        "bio": "Mehmet Sıtkı Tuncay ukończył Wydział Stomatologii Uniwersytetu Hacettepe w 2002 roku. Po ukończeniu studiów nieprzerwanie kontynuuje pracę zawodową i uważnie śledzi zastosowania stomatologii cyfrowej. Zgodnie ze swoim doświadczeniem zawodowym kontynuuje pracę szczególnie w dziedzinie chirurgii stomatologicznej i implantologii; oferuje pacjentom bezpieczne, staranne i indywidualnie dopasowane podejście do leczenia."
+      },
+      "sibelZeynepArslan": {
+        "name": "Dt. Sibel Zeynep Arslan",
+        "bio": "Dt. Sibel Zeynep Arslan ukończyła Wydział Stomatologii Uniwersytetu Okan w Stambule w 2023 roku. Kontynuuje pracę zawodową w dziedzinie stomatologii ogólnej i zajmuje się zdrowiem jamy ustnej oraz zębów, w szczególności stomatologią estetyczną, leczeniem odtwórczym, leczeniem protetycznym, leczeniem periodontologicznym, wybielaniem zębów i projektowaniem uśmiechu. Swoim pacjentom oferuje leczenie łączące estetykę i funkcję, zgodnie z aktualnymi metodami leczenia."
+      },
+      "huriyeSudeAvci": {
+        "name": "Dt. Huriye Sude Avcı",
+        "bio": "Dt. Huriye Sude Avcı ukończyła Wydział Stomatologii Uniwersytetu Kent w Stambule w 2024 roku. W ramach praktyki stomatologii ogólnej świadczy usługi w zakresie stomatologii odtwórczej i estetycznej, endodoncji, higieny jamy ustnej, stomatologii profilaktycznej oraz diagnostyki i leczenia."
+      },
+      "burcuErdemDemir": {
+        "name": "Spec. dt. Burcu Erdem Demir",
+        "bio": "Spec. dt. Burcu Erdem Demir ukończyła Wydział Stomatologii Uniwersytetu Suleymana Demirela w 2021 roku. Szkolenie specjalizacyjne odbyła w Katedrze Pedodoncji tego samego uniwersytetu, a w 2025 roku uzyskała tytuł specjalisty w dziedzinie stomatologii dziecięcej. Do jej klinicznych obszarów pracy należą: stomatologia profilaktyczna i zapobiegawcza, stosowanie fluoryzacji i lakowania bruzd, leczenie odtwórcze i endodontyczne zębów mlecznych i stałych, leczenie żywej miazgi, korony estetyczne i stalowe (nierdzewne), postępowanie w urazach zębów, wrodzone anomalie zębowe, utrzymywacze przestrzeni oraz leczenie stomatologiczne w znieczuleniu ogólnym. Zgodnie z aktualnymi podejściami naukowymi oferuje bezpieczne, skoncentrowane na dziecku leczenie dostosowane do indywidualnych potrzeb dzieci."
+      }
+    }
+  },
   "aboutUs": {
     "title": "O nas",
     "slogan1": "Twój Uśmiech Jest",

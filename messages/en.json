@@ -122,6 +122,37 @@
       "url": "menu"
     }
   },
+  "DentistPage": {
+    "close": "Close",
+    "specialties": {
+      "generalDentist": "General Dentist",
+      "pedodontist": "Pediatric Dentist"
+    },
+    "universities": {
+      "hacettepe": "Hacettepe University",
+      "istanbulOkan": "Istanbul Okan University",
+      "istanbulKent": "Istanbul Kent University",
+      "suleymanDemirel": "Suleyman Demirel University"
+    },
+    "doctors": {
+      "mehmetSitkiTuncay": {
+        "name": "Dt. Mehmet Sıtkı Tuncay",
+        "bio": "Mehmet Sıtkı Tuncay graduated from Hacettepe University Faculty of Dentistry in 2002. Following his graduation, he has continued his professional work without interruption and closely follows digital dentistry applications. In line with his professional experience, he particularly continues his work in the fields of surgical dentistry and implant applications; he offers his patients safe, meticulous and personalized treatment approaches."
+      },
+      "sibelZeynepArslan": {
+        "name": "Dt. Sibel Zeynep Arslan",
+        "bio": "Dt. Sibel Zeynep Arslan graduated from Istanbul Okan University Faculty of Dentistry in 2023. She continues her professional work in general dentistry and deals with oral and dental health applications, particularly aesthetic dentistry, restorative treatments, prosthetic dental treatments, periodontal treatments, teeth whitening and smile design. She offers her patients treatments that combine aesthetics and function in line with current treatment approaches."
+      },
+      "huriyeSudeAvci": {
+        "name": "Dt. Huriye Sude Avcı",
+        "bio": "Dt. Huriye Sude Avcı graduated from Istanbul Kent University Faculty of Dentistry in 2024. Within the scope of general dentistry practice, she provides services in restorative and aesthetic dentistry, endodontics, oral hygiene, preventive dentistry, and diagnosis and treatment applications."
+      },
+      "burcuErdemDemir": {
+        "name": "Spec. Dt. Burcu Erdem Demir",
+        "bio": "Spec. Dt. Burcu Erdem Demir graduated from Süleyman Demirel University Faculty of Dentistry in 2021. She completed her specialization training in the Department of Pedodontics at the same university and received the title of specialist in Pediatric Dentistry in 2025. Her clinical areas of work include preventive and protective dentistry applications, fluoride and fissure sealant applications, restorative and endodontic treatments of primary and permanent teeth, vital pulp therapies, aesthetic and stainless steel crown applications, dental trauma management, developmental dental anomalies, space maintainer applications, and dental treatments under general anesthesia. In line with current scientific approaches, she offers safe and child-focused treatments suitable for children's individual needs."
+      }
+    }
+  },
   "aboutUs": {
   "title": "About Us",
   "slogan1": "YOUR SMILE IS",
